@@ -72,6 +72,7 @@
             this.label16 = new System.Windows.Forms.Label();
             this.textBox8 = new System.Windows.Forms.TextBox();
             this.label18 = new System.Windows.Forms.Label();
+            this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.roundedPanel1.SuspendLayout();
             this.roundedPanel2.SuspendLayout();
@@ -637,6 +638,15 @@
             this.label18.TabIndex = 0;
             this.label18.Text = "Cliente:";
             // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(516, 20);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(75, 23);
+            this.button1.TabIndex = 18;
+            this.button1.Text = "button1";
+            this.button1.UseVisualStyleBackColor = true;
+            // 
             // frmVenta
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -647,6 +657,7 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(10)))), ((int)(((byte)(19)))), ((int)(((byte)(35)))));
             this.ClientSize = new System.Drawing.Size(1370, 638);
             this.ControlBox = false;
+            this.Controls.Add(this.button1);
             this.Controls.Add(this.roundedPanel5);
             this.Controls.Add(this.roundedPanel3);
             this.Controls.Add(this.roundedPanel1);
@@ -725,5 +736,6 @@
         private System.Windows.Forms.TextBox textBox9;
         private System.Windows.Forms.Label label16;
         private System.Windows.Forms.TextBox textBox8;
+        private System.Windows.Forms.Button button1;
     }
 }
